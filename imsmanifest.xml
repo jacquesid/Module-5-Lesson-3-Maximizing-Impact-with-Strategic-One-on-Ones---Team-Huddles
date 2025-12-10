@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6RfIKo1JNQs" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Module 5 Lesson 3 –Leading Energized and Purposeful Team Check-Ins</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Module_5_Lesson_3_–Leading_Energized_and_Purposeful_Team_Check-Ins_ORG">
+    <organization identifier="Module_5_Lesson_3_–Leading_Energized_and_Purposeful_Team_Check-Ins_ORG">
+      <title>Module 5 Lesson 3 –Leading Energized and Purposeful Team Check-Ins</title>
+      <item identifier="Lesson_1_Mod_3_SCO" isvisible="true" identifierref="__6RfIKo1JNQs_RES">
+        <title>Module 5 Lesson 3 –Leading Energized and Purposeful Team Check-Ins</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6RfIKo1JNQs_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/5Z9qlrcq8AR.png" />
+      <file href="mobile/5eQRHWfeXXo.png" />
+      <file href="story_content/video_5v7OgaLKPwZ_5_56_1316x740.mp4" />
+      <file href="mobile/poster_6nBgoRo0TfQ_video_5v7OgaLKPwZ_5_56_1316x740.jpg" />
+      <file href="mobile/6VhZew4OlsT.png" />
+      <file href="mobile/6SzsaIUSleg.png" />
+      <file href="mobile/5aSmUxo6Yvx.gif" />
+      <file href="mobile/5aSmUxo6Yvx_C-20.gif" />
+      <file href="mobile/67epiMoUwQG.gif" />
+      <file href="mobile/67epiMoUwQG_C-20.gif" />
+      <file href="mobile/6aRpniJpAHC.gif" />
+      <file href="mobile/6aRpniJpAHC_C-20.gif" />
+      <file href="mobile/6VGrUC40lQP.png" />
+      <file href="story_content/video_5WVavw8lfRM_5_56_1164x656.mp4" />
+      <file href="mobile/poster_5qqlonInO8C_video_5WVavw8lfRM_5_56_1164x656.jpg" />
+      <file href="story_content/video_60oSszDFwtk_5_56_1164x654.mp4" />
+      <file href="mobile/poster_61cGDuza9mu_video_60oSszDFwtk_5_56_1164x654.jpg" />
+      <file href="story_content/video_6oZRRrKhwsf_5_56_1164x656.mp4" />
+      <file href="mobile/poster_6VcImdRyqXh_video_6oZRRrKhwsf_5_56_1164x656.jpg" />
+      <file href="mobile/6AdqFrXBy9B.gif" />
+      <file href="mobile/6AdqFrXBy9B_C-20.gif" />
+      <file href="mobile/5XPEwdXBZNN.gif" />
+      <file href="mobile/5XPEwdXBZNN_C-20.gif" />
+      <file href="mobile/6RIfCBH90Uu.gif" />
+      <file href="mobile/6RIfCBH90Uu_C-20.gif" />
+      <file href="mobile/5fof62w0rF0.gif" />
+      <file href="mobile/5fof62w0rF0_C-20.gif" />
+      <file href="story_content/video_5uVK25y2eXc_5_56_1164x654.mp4" />
+      <file href="mobile/poster_5sre5nBpCRr_video_5uVK25y2eXc_5_56_1164x654.jpg" />
+      <file href="story_content/video_62p2drlqfKi_5_56_1164x656.mp4" />
+      <file href="mobile/poster_67pd4nBgJJo_video_62p2drlqfKi_5_56_1164x656.jpg" />
+      <file href="story_content/video_6ItY8c9mZsV_5_56_1164x656.mp4" />
+      <file href="mobile/poster_5YioeegAFyO_video_6ItY8c9mZsV_5_56_1164x656.jpg" />
+      <file href="story_content/video_6HH9PHzSIK0_5_56_1164x654.mp4" />
+      <file href="mobile/poster_6L1u4HMpfRm_video_6HH9PHzSIK0_5_56_1164x654.jpg" />
+      <file href="story_content/video_6RbM0v45vZf_5_56_1196x672.mp4" />
+      <file href="mobile/poster_6XrWJjGBTy3_video_6RbM0v45vZf_5_56_1196x672.jpg" />
+      <file href="mobile/5c2E8Qu9bGL_X.png" />
+      <file href="mobile/6Edrkfjlil6.png" />
+      <file href="mobile/67W2bQrLf2v.gif" />
+      <file href="mobile/67W2bQrLf2v_C-20.gif" />
+      <file href="mobile/5aGYQZOGQbI.gif" />
+      <file href="mobile/5aGYQZOGQbI_C-20.gif" />
+      <file href="mobile/6LlYnQ8rr5j.gif" />
+      <file href="mobile/6LlYnQ8rr5j_C-20.gif" />
+      <file href="mobile/6OgU9n6I1yy.gif" />
+      <file href="mobile/6OgU9n6I1yy_C-20.gif" />
+      <file href="mobile/6JDY39jD6pP.gif" />
+      <file href="mobile/6JDY39jD6pP_C-20.gif" />
+      <file href="mobile/5o6KtUfpOHn.png" />
+      <file href="mobile/5spvUBgcmq9.png" />
+      <file href="mobile/5YOOPvOso4C.png" />
+      <file href="mobile/6AeTFYBrWiu.png" />
+      <file href="mobile/6MdE3mI3f8W.png" />
+      <file href="mobile/6ndChAEhGCV.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="mobile/txt__default_657MGh3Iv0o.png" />
+      <file href="mobile/txt__default_6UjDlqwXntN.png" />
+      <file href="mobile/txt__default_6GodpIHUpHF.png" />
+      <file href="mobile/txt__default_5k7rf5xj2h6.png" />
+      <file href="mobile/txt__default_5iGgSsmUtzc.png" />
+      <file href="mobile/txt__default_5lMF3gwn53x.png" />
+      <file href="mobile/txt__default_6Mo67LUcVRu.png" />
+      <file href="mobile/txt__default_5aZA4pMgRjV.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5cSMAdZl5rN.js" />
+      <file href="html5/data/js/5lD6YTb97Fg.js" />
+      <file href="html5/data/js/5zfiv8c2i95.js" />
+      <file href="html5/data/js/68VxRVR9CZu.js" />
+      <file href="html5/data/js/6joaBUDn9bq.js" />
+      <file href="html5/data/js/6lQfgvKSZC8.js" />
+      <file href="html5/data/js/6QjVwMRptPe.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
